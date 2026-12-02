@@ -54,6 +54,19 @@
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toBottomOf="@id/cityNameText" />
 
+            <TextView
+                android:id="@+id/lastUpdatedText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:alpha="0.8"
+                android:text=""
+                android:textColor="@color/white"
+                android:textSize="13sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/dateText" />
+
             <!-- Weather Image -->
             <ImageView
                 android:id="@+id/weatherIcon"
@@ -65,7 +78,7 @@
                 android:src="@drawable/ic_01d"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintTop_toBottomOf="@id/dateText" />
+                app:layout_constraintTop_toBottomOf="@id/lastUpdatedText" />
 
             <!-- Temperature and Description -->
             <TextView
